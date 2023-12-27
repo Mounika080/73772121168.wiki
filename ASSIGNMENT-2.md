@@ -22,7 +22,7 @@ Q5: Poster Designing and Presentation
 2.	Please feel free to use any tool by your own.
 
 3.	This should be printed in an A3 Sheet.
-![poster](https://github.com/Mounika080/73772121168/assets/153155017/6aef53fd-15ed-4bac-afcf-e6e788c9f239)
+https://drive.google.com/file/d/111c3tZxKYtoDQ7GzpBCgVHWGchbQc8xC/view?usp=drivesdk
 
 Q6: Case Studies of Successful DevOps Implementations: 9M
 Create a PPT by taking a real-world case studies of companies that have successfully implemented DevOps practices.
@@ -42,6 +42,8 @@ Slide 12: Lessons Learned
 Slide 13: Future Roadmap
 Slide 14: Testimonials
 Slide 15: Visual Metrics
+https://docs.google.com/presentation/d/111RHZToUeg3cQy87tpMiEl6yp8mg29cn/edit?usp=drivesdk&ouid=110483573942012272335&rtpof=true&sd=true
+
 
 
 
