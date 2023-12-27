@@ -57,6 +57,8 @@ c.	Trainer’s LinkedIn handle
 6.	Add the URL of the GitHub Wiki pages
 7.	Add the poster that you have created for this course
 
+https://www.linkedin.com/posts/mounika-s-947595269_hello-connections-this-is-mounikas-i-activity-7145859603430334464-eQtY?utm_source=share&utm_medium=member_android
+
 
 Q8: Dev.to Post: 4M
 1.	Create an account in Dev.to website. 1M
