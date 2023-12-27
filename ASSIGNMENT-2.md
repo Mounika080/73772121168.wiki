@@ -44,6 +44,30 @@ Slide 14: Testimonials
 Slide 15: Visual Metrics
 https://docs.google.com/presentation/d/111RHZToUeg3cQy87tpMiEl6yp8mg29cn/edit?usp=drivesdk&ouid=110483573942012272335&rtpof=true&sd=true
 
+Q7: LinkedIn Post: 3M
+Create a LinkedIn post with the below mentioned things: 
+1.	Your experience in this course
+2.	Your learnings out of this course
+3.	Add the screenshots of the Jenkins/application
+4.	Tag the below mentioned members
+a.	KSRCT LinkedIn handle
+b.	Principal Sir’s LinkedIn handle & Respective Department HoD’s LinkedIn handle
+c.	Trainer’s LinkedIn handle
+5.	Add the GitHub URL where you have commit the code
+6.	Add the URL of the GitHub Wiki pages
+7.	Add the poster that you have created for this course
+
+
+Q8: Dev.to Post: 4M
+1.	Create an account in Dev.to website. 1M
+2.	Create a public post in the same website for the given tool with the given template: 3M
+a.	Programming Language used to create that tool
+b.	Parent Company of that tool
+c.	Tool Overview: Purpose and Functionality
+d.	Logo of that tool
+e.	Whether it is open source or paid one
+https://dev.to/mouni123/rundeck-12d2
+
 
 
 
